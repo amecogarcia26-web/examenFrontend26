@@ -1,5 +1,5 @@
 import ListaProductos from './component/ListaProductos'
-import Formulario from './component/formulario'
+import Formulario from './component/Formulario'
 import './App.css'
 
 function App() {
